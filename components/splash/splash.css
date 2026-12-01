@@ -1248,6 +1248,12 @@ html:has(.landing-page) {
   margin-top: 8px;
 }
 
+.footer-shine-tagline-hashtag {
+  font-family: var(--font-playfair);
+  font-style: italic;
+  color: var(--color-teal);
+}
+
 /* ==========================================
    INSTAGRAM CAROUSEL (full-width stripe, 5 visible)
    ========================================== */

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Suspense } from "react";
 import Loading from "./loading";
-import { Poppins } from "next/font/google";
+import { Poppins, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import { sharedSiteMetadata } from "@/lib/site-metadata";
 
@@ -10,6 +10,14 @@ const poppins = Poppins({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-poppins",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  style: ["normal", "italic"],
+  variable: "--font-playfair",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -56,7 +64,9 @@ export default function RootLayout({
         {/* End Crazy Egg */}
       </head>
 
-      <body className={`min-h-screen h-full bg-white ${poppins.className}`}>
+      <body
+        className={`min-h-screen h-full bg-white ${poppins.className} ${playfair.variable}`}
+      >
         {/* Google Tag Manager (noscript) */}
         <noscript>
           <iframe
