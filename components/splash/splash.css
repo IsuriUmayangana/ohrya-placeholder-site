@@ -72,6 +72,7 @@ html:has(.landing-page) {
    ========================================== */
 .landing-page {
   --nav-h: 72px;
+  --footer-promo-gap: 50px;
   width: 100%;
   min-height: 100vh;
   margin: 0 auto;
@@ -891,7 +892,7 @@ html:has(.landing-page) {
 .footer-disclaimer {
   position: relative;
   z-index: 10;
-  margin: 50px auto 0;
+  margin: var(--footer-promo-gap) auto 0;
   padding: 0 20px;
 }
 
@@ -1223,6 +1224,28 @@ html:has(.landing-page) {
   height: 100%;
   fill: currentColor;
   display: block;
+}
+
+.footer-shine-tagline {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  margin: 0;
+  padding: var(--footer-promo-gap) 20px 0;
+  text-align: center;
+}
+
+.footer-shine-tagline-line {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-white);
+}
+
+.footer-shine-tagline-line + .footer-shine-tagline-line {
+  margin-top: 8px;
 }
 
 /* ==========================================
@@ -1735,6 +1758,10 @@ html:has(.landing-page) {
     --nav-h: 64px;
   }
 
+  .landing-page {
+    --footer-promo-gap: 40px;
+  }
+
   .site-announce {
     padding: 6px 16px;
   }
@@ -2026,7 +2053,6 @@ html:has(.landing-page) {
   }
 
   .footer-disclaimer {
-    margin-top: 40px;
     max-width: 320px;
   }
 

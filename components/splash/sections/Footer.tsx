@@ -55,6 +55,11 @@ export default function Footer() {
         ))}
       </nav>
 
+      <div className="footer-shine-tagline">
+        <p className="footer-shine-tagline-line">GIVE . VOTE . SHINE</p>
+        <p className="footer-shine-tagline-line">#GiveSo</p>
+      </div>
+
       <p className="disclaimer footer-disclaimer">
         Terms and conditions apply. Participation, eligibility, referral qualification,
         <br className="mobile-display-br" />
