@@ -56,7 +56,7 @@ export default function Footer() {
       </nav>
 
       <div className="footer-shine-tagline">
-        <p className="footer-shine-tagline-line">GIVE.VOTE.SHINE</p>
+        <p className="footer-shine-tagline-line">GIVE. VOTE. SHINE.</p>
         <p className="footer-shine-tagline-line footer-shine-tagline-hashtag">#GiveSo</p>
       </div>
 
