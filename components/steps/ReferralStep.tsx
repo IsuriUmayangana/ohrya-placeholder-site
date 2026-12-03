@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   buildWhatsAppShareUrl,
-  copyReferralShareText,
+  copyReferralLinkOnly,
   shareReferralToFacebook,
   shareReferralToLinkedIn,
   shareReferralToMessenger,
@@ -202,7 +202,7 @@ export default function ReferralStep({ referralCode, email, showLogo = false }: 
   }
 
   async function copyLink() {
-    const copied = await copyReferralShareText(referralLink);
+    const copied = await copyReferralLinkOnly(referralLink);
     if (copied) {
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);

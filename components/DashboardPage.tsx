@@ -7,7 +7,7 @@ import NotFound from "./ui/NotFond";
 import Image from "next/image";
 import Link from "next/link";
 import { buildDashboardUrl, buildLeaderboardUrl, buildReferralSignupUrl, ensureAbsoluteReferralLink } from "@/lib/site-urls";
-import { copyReferralShareText } from "@/lib/referral-share";
+import { copyReferralLinkOnly } from "@/lib/referral-share";
 
 interface Props {
   slug: string;
@@ -45,7 +45,7 @@ export default function DashboardPage({ slug }: Props) {
   }, [fetchStats]);
 
   async function copyLink(link: string) {
-    const copied = await copyReferralShareText(link);
+    const copied = await copyReferralLinkOnly(link);
     if (copied) {
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);

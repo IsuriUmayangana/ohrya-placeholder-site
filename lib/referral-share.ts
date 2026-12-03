@@ -28,6 +28,16 @@ export async function copyReferralShareText(referralLink: string): Promise<boole
   }
 }
 
+/** Clipboard copy for the referral page / dashboard “Copy” button — URL only. */
+export async function copyReferralLinkOnly(referralLink: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(ensureAbsoluteReferralLink(referralLink));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 function buildReferralShareTextForMessenger(referralLink: string): string {
   return `${REFERRAL_SHARE_MESSAGE}\n${buildMessengerShareLink(referralLink)}`;
 }
